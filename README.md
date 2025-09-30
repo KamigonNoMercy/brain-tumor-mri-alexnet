@@ -15,7 +15,6 @@ Watch the analysis walkthrough here:
 
 The dataset used in this project is the **Brain Tumor MRI Dataset (2A)**, containing T1-weighted contrast-enhanced MRI images.  
 
-👉 *(insert dataset link if public, or mention local use only)*
 
 ### Classes
 - `glioma`  
